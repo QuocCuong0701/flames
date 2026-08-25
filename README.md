@@ -30,45 +30,7 @@ https://my.telegram.org → **API development tools** → copy `api_id`/`api_has
 npm run login
 ```
 
-## Bước 3 — Lấy initData
-
-```bash
-npm run webview
-```
-
-Lưu initData vào `session/initData.txt`. initData hết hạn ~24h, nhưng `bot.js` sẽ **tự refresh lại** (mỗi 1h hoặc khi gặp lỗi auth).
-
-## Bước 4 — Reverse-engineer & Probe
-
-Sau khi login, bạn cần reverse-engineer API của FlamesEarnBot:
-
-### Cách 1: Dùng browser DevTools
-1. Mở FlamesEarn bot trong Telegram
-2. Mở mini-app
-3. F12 → Network tab
-4. Click qua các chức năng (mining, tasks, games)
-5. Ghi lại các API calls (URL, payload, response)
-
-### Cách 2: Dùng mitmproxy
-1. Cài mitmproxy: `pip install mitmproxy`
-2. Chạy: `mitmproxy`
-3. Proxy traffic từ điện thoại qua mitmproxy
-4. Xem các API calls
-
-### Cập nhật code
-Sau khi reverse-engineer xong:
-1. Cập nhật `BASE_URL` và `ORIGIN` trong `lib/game.js`
-2. Cập nhật các function trong `lib/game.js` với endpoints thực tế
-3. Cập nhật `TASK_LIST` trong `bot.js` với các task đã discover
-4. Cập nhật `REPEATABLE_TASKS` trong `scripts/probe-tasks.js`
-
-## Bước 5 — Test Tasks
-
-```bash
-npm run probe-tasks
-```
-
-## Bước 6 — Auto-play
+## Bước 4 — Auto-play
 
 ```bash
 npm run start
