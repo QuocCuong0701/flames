@@ -30,7 +30,7 @@ https://my.telegram.org → **API development tools** → copy `api_id`/`api_has
 npm run login
 ```
 
-## Bước 4 — Auto-play
+## Bước 3 — Auto-play
 
 ```bash
 npm run start
