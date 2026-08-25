@@ -24,6 +24,8 @@ npm install
 
 https://my.telegram.org → **API development tools** → copy `api_id`/`api_hash` vào `.env` (copy từ `.env.example`).
 
+**Thay ref ở .env, thay START_PARAM bằng ref của mình**
+
 ## Bước 2 — Đăng nhập Telegram
 
 ```bash
